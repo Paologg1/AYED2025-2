@@ -41,10 +41,12 @@ int main() {
     p1.edad = 22;
     p1.nombre = "pepe";
 
+
     Persona p2 = p1;
 
     p1.edad = 33;
     p1.nombre = "juan";
+
 
     Persona p3;
     p3 = p1;
@@ -52,9 +54,19 @@ int main() {
     // PersonaConst pc;
     PersonaConst pc = PersonaConst(11, "hola");
     PersonaConst pc1 = PersonaConst("hola");
-    // PersonaConst pc3;
-    // pc = pc1;
-    // PersonaConst pc2 = pc1;
+    
+    //Revisar objetos
+    std::cout << p1.edad << std::endl;
+    std::cout << p1.nombre << std::endl;
+    std::cout << p2.edad << std::endl;
+    std::cout << p2.nombre << std::endl;
+    std::cout << p3.edad << std::endl;
+    std::cout << p3.nombre << std::endl;
+    std::cout << pc.edad << std::endl;
+    std::cout << pc.nombre << std::endl;
+    std::cout << pc1.edad << std::endl;
+    std::cout << pc1.nombre << std::endl;
+    
 }
 
 void inventario () {
